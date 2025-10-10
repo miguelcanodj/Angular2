@@ -1,0 +1,35 @@
+<h3>Agregar nuevo usuario</h3>
+
+<form (ngSubmit)="saveUser()" #userForm="ngForm" class="formulario">
+
+  <mat-form-field appearance="fill">
+    <mat-label>Nombre</mat-label>
+    <input matInput placeholder="Nombre" name="name" [(ngModel)]="newUser.name" required #nameInput="ngModel" />
+    <mat-error *ngIf="nameInput.invalid && nameInput.touched">El nombre es obligatorio</mat-error>
+  </mat-form-field>
+
+  <mat-form-field appearance="fill">
+    <mat-label>Compañía</mat-label>
+    <input matInput placeholder="Compañía" name="company" [(ngModel)]="newUser.company!.name" required #companyInput="ngModel" />
+    <mat-error *ngIf="companyInput.invalid && companyInput.touched">La compañía es obligatoria</mat-error>
+  </mat-form-field>
+
+  <mat-form-field appearance="fill">
+    <mat-label>Email</mat-label>
+    <input matInput placeholder="Email" type="email" name="email" [(ngModel)]="newUser.email" required #emailInput="ngModel" />
+    <mat-error *ngIf="emailInput.invalid && emailInput.touched">El email es obligatorio y debe ser válido</mat-error>
+  </mat-form-field>
+
+  <mat-form-field appearance="fill">
+    <mat-label>Teléfono</mat-label>
+    <input matInput placeholder="Teléfono" name="phone" [(ngModel)]="newUser.phone" />
+  </mat-form-field>
+
+  <mat-form-field appearance="fill">
+    <mat-label>Sitio Web</mat-label>
+    <input matInput placeholder="Sitio Web" name="website" [(ngModel)]="newUser.website" />
+  </mat-form-field>
+
+  <button mat-raised-button color="primary" type="submit" [disabled]="userForm.invalid">Agregar usuario</button>
+
+</form>

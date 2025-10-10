@@ -1,0 +1,79 @@
+.toolbar {
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.page-container {
+  padding: 2rem;
+  background-color: #f5f6fa;
+  min-height: 100vh;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.user-card {
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background-color: white;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  }
+
+  mat-card-header {
+    align-items: center;
+  }
+
+  .avatar {
+    background-color: #3f51b5;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  mat-card-content {
+    padding-top: 0.5rem;
+
+    p {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0.4rem 0;
+      font-size: 14px;
+      color: #555;
+
+      mat-icon {
+        font-size: 18px;
+        color: #3f51b5;
+      }
+    }
+  }
+}
+
+.center {
+  text-align: center;
+  padding: 2rem;
+  font-size: 18px;
+}
+
+.error {
+  color: red;
+}

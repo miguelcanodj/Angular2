@@ -1,0 +1,22 @@
+<div class="page-container">
+  <h2 class="page-title">Lista de usuarios</h2>
+
+  <div *ngIf="loading" class="center">Cargando usuarios...</div>
+  <div *ngIf="error" class="center error">{{ error }}</div>
+
+  <div class="users-grid" *ngIf="!loading && !error">
+    <mat-card *ngFor="let u of users$ | async" class="user-card">
+      <mat-card-header>
+        <div mat-card-avatar class="avatar">{{ u.name[0] }}</div>
+        <mat-card-title>{{ u.name }}</mat-card-title>
+        <mat-card-subtitle>{{ u.company?.name }}</mat-card-subtitle>
+      </mat-card-header>
+
+      <mat-card-content>
+        <p><mat-icon>email</mat-icon> {{ u.email }}</p>
+        <p><mat-icon>phone</mat-icon> {{ u.phone }}</p>
+        <p><mat-icon>language</mat-icon> {{ u.website }}</p>
+      </mat-card-content>
+    </mat-card>
+  </div>
+</div>
