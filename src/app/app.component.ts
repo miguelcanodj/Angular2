@@ -16,6 +16,6 @@ export class AppComponent {
   constructor(private router: Router) {}
 
   goToCreate() {
-    this.router.navigate(['/users/create']); // Navega a /users/create
+    this.router.navigate(['/users/create']); 
   }
 }

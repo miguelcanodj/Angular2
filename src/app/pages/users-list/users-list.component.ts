@@ -14,11 +14,11 @@ import { Observable } from 'rxjs';
   styleUrls: ['./users-list.component.scss'],
 })
 export class UsersListComponent {
-  users$!: Observable<User[]>; // ⬅️ inicializamos luego
+  users$!: Observable<User[]>; 
   loading = false;
   error: string | null = null;
 
   constructor(private usersService: UsersService) {
-    this.users$ = this.usersService.users$; // ⬅️ aquí ya sí se puede usar
+    this.users$ = this.usersService.users$; 
   }
 }

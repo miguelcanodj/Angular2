@@ -1,15 +1,15 @@
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
-import { FormsModule } from '@angular/forms'; // ✅ agregado
+import { FormsModule } from '@angular/forms'; 
 import { AppComponent } from './app.component';
-import { UsersCreateComponent } from './pages/users-create/users-create.component'; // ✅ ruta corregida
+import { UsersCreateComponent } from './pages/users-create/users-create.component'; 
 
 @NgModule({
   imports: [
     BrowserModule,
-    FormsModule,           // ✅ agregado
-    AppComponent,          // ✅ standalone
-    UsersCreateComponent   // ✅ standalone
+    FormsModule,           
+    AppComponent,          
+    UsersCreateComponent   
   ],
   bootstrap: [AppComponent]
 })
